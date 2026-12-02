@@ -197,11 +197,13 @@ VALUES
 ('AC11.04', 'Mesurer l’importance de maîtriser la structure des données à exploiter', 1, 'C1'),
 ('AC11.05', 'Comprendre les structures algorithmiques de base et leur contexte d’usage', 1, 'C1'),
 ('AC11.06', 'Prendre conscience de l’intérêt de la programmation', 1, 'C1'),
+
 ('AC21.01', 'Comprendre l’organisation des données de l’entreprise', 2, 'C1'),
 ('AC21.02', 'Réaliser le rôle central et spécifique de l’entrepôt de données dans la chaîne décisionnelle', 2, 'C1'),
 ('AC21.03', 'Identifier et résoudre les problèmes d’intégration de sources complémentaires et hétérogènes', 2, 'C1'),
 ('AC21.04', 'Comprendre la nécessité de tester, corriger et documenter un programme', 2, 'C1'),
 ('AC21.05', 'Apprécier l’intérêt de briques logicielles existantes et savoir les utiliser', 2, 'C1'),
+
 ('AC31.01', 'Identifier les solutions technologiques permettant la collecte et la diffusion de données', 3, 'C1'),
 ('AC31.02', 'Comprendre les spécificités des données complexes et de leur exploitation', 3, 'C1'),
 ('AC31.03', 'Savoir mener une veille technologique', 3, 'C1');
@@ -215,11 +217,13 @@ VALUES
 ('AC12.04', 'Comprendre l’intérêt des synthèses numériques et graphiques pour mettre en évidence des liaisons entre variables', 1, 'C2'),
 ('AC12.05', 'Comprendre l’intérêt de l’utilisation d’un modèle probabiliste', 1, 'C2'),
 ('AC12.06', 'Appréhender la notion de fluctuation d’échantillonnage, notamment à l’aide de simulations probabilistes', 1, 'C2'),
+
 ('AC22.01', 'Prendre conscience de la différence entre modélisation statistique et analyse exploratoire', 2, 'C2'),
 ('AC22.02', 'Saisir la spécificité de l’analyse des données temporelles', 2, 'C2'),
 ('AC22.03', 'Comprendre l’intérêt des analyses multivariées pour synthétiser et résumer l’information portée par plusieurs variables', 2, 'C2'),
 ('AC22.04', 'Appréhender l’idée de confronter une hypothèse avec la réalité pour prendre une décision', 2, 'C2'),
 ('AC22.05', 'Apprécier les limites de validité et les conditions d’application d’une analyse', 2, 'C2'),
+
 ('AC32.01', 'Prendre conscience des différences entre des outils statistiques pour choisir le plus adapté', 3, 'C2'),
 ('AC32.02', 'Saisir l’importance de mettre en œuvre des méthodes adaptées aux domaines et aux données spécifiques', 3, 'C2'),
 ('AC32.03', 'Prendre conscience des limites des méthodes classiques pour l’analyse de données complexes', 3, 'C2'),
@@ -234,11 +238,13 @@ VALUES
 ('AC13.04', 'Lors de la restitution des résultats, mesurer l’importance d’expliciter également la démarche suivie', 1, 'C3'),
 ('AC13.05', 'Comprendre les intérêts de la datavisualisation et de l’infographie', 1, 'C3'),
 ('AC13.06', 'Mesurer l’importance d’une expression précise et nuancée pour communiquer les résultats en français et dans une langue étrangère', 1, 'C3'),
+
 ('AC23.01', 'Saisir l’intérêt de mobiliser des ressources métiers liées à l’environnement, notamment économique et international', 2, 'C3'),
 ('AC23.02', 'Savoir défendre ses choix d’analyses', 2, 'C3'),
 ('AC23.03', 'Saisir la nécessité de choisir des indicateurs pertinents pour communiquer sur les résultats', 2, 'C3'),
 ('AC23.04', 'Prendre conscience de la rigueur requise dans ses productions et dans leur communication', 2, 'C3'),
 ('AC23.05', 'Comprendre les enjeux des relations professionnelles adaptées à l’interlocuteur et à sa culture', 2, 'C3'),
+
 ('AC33.01', 'Savoir transformer la donnée pour la mettre en conformité avec des normes', 3, 'C3'),
 ('AC33.02', 'Mesurer l’impact du respect de la législation sur le droit des données', 3, 'C3'),
 ('AC33.03', 'Identifier les clés d’une bonne communication', 3, 'C3'),
@@ -253,7 +259,25 @@ VALUES
 ('AC24.02VCOD', 'Percevoir les enjeux de l’automatisation et de l’interopérabilité des tâches', 2, 'C4'),
 ('AC24.03VCOD', 'Choisir les outils, logiciels ou langages adaptés', 2, 'C4'),
 ('AC24.04VCOD', 'Comprendre le cycle de vie d’un projet informatique', 2, 'C4'),
+
 ('AC34.01VCOD', 'Prendre conscience des moyens spécifiques nécessaires pour exploiter les Big Data ou les flux de données', 3, 'C4'),
 ('AC34.02VCOD', 'Défendre ses choix de solution par un argumentaire éclairé', 3, 'C4'),
 ('AC34.03VCOD', 'Comprendre l’intérêt d’appliquer des méthodes de développement dans un projet informatique', 3, 'C4'),
 ('AC34.04VCOD', 'Apprécier l’intérêt d’un gestionnaire de versions de code', 3, 'C4');
+
+-- NIVEAUX DES COMPÉTENCES PAR ANNÉE
+INSERT INTO NIVEAU_COMPETENCE (id_competence, annee_but, intitule)
+VALUES
+('C1', 1, 'Traiter des données structurées'),
+('C2', 1, 'Mettre en œuvre une analyse descriptive'),
+('C3', 1, 'Contextualiser et présenter les données'),
+
+('C1', 2, 'Automatiser le traitement de données multidimensionnelles'),
+('C2', 2, 'Mettre en œuvre une analyse exploratoire'),
+('C3', 2, 'Restituer et argumenter ses résultats'),
+('C4', 2, 'Développer un composant d’une solution décisionnelle'),
+
+('C1', 3, 'Intégrer le traitement de données complexes'),
+('C2', 3, 'Mettre en œuvre une analyse exploratoire de données complexes'),
+('C3', 3, 'Intégrer et valoriser sa production dans l’écosystème de l’entreprise'),
+('C4', 3, 'Participer au déploiement d’une solution décisionnelle');
